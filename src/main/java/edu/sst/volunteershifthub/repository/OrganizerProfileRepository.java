@@ -11,7 +11,13 @@ import java.util.Optional;
 public interface OrganizerProfileRepository
         extends JpaRepository<OrganizerProfile, Long> {
 
-    Optional<OrganizerProfile> findByContactEmailIgnoreCase(String email);
+    @Query("""
+        SELECT p
+        FROM OrganizerProfile p
+        WHERE LOWER(p.contactEmail) = LOWER(:email)
+        """)
+    Optional<OrganizerProfile> findByEmailIgnoreCase(
+            @Param("email") String email);
 
     @Query("""
         SELECT DISTINCT p
