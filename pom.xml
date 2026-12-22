@@ -11,8 +11,8 @@
 	<groupId>edu.sst</groupId>
 	<artifactId>volunteershifthub</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>Volunteer Shift Hub</name>
+	<description>REST API for managing organizer profiles and volunteer shift listings</description>
 	<url/>
 	<licenses>
 		<license/>
